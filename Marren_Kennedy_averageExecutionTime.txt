@@ -1,0 +1,3 @@
+10     1.48 microsecond(s)
+100    18.88 microsecond(s)
+1000    223.96 microsecond(s)

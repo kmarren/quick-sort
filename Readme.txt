@@ -1,0 +1,3 @@
+To compile my code, call 'make generate' then './a.out'. This will generate 75 random text files. This step is optional if you intend to provide your own text file.
+
+Next call 'make' which will generate the Marren_Kennedy_QuickSort executable file. Finally, run ./Marren_Kennedy_QuickSort <inputFile> <outputFile>. Make sure the inputFile is one that you have created or generated already. Additionally, make sure that Marren_Kennedy_executionTime.txt is located in the same directory, as this is needed to append the execution time to the file.
